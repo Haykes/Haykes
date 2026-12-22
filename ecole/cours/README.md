@@ -1,6 +1,6 @@
-# École et cours
+# Mes projets de cours
 
-Ces 14 dépôts retracent mes exercices et mes ateliers en équipe. Pour chacun, j’ai retenu un point concret travaillé pendant le cours. Les deux dépôts de bulletins d’essai correspondent au même atelier.
+J’ai regroupé ici 14 dépôts de formation. Pour chaque exercice, je présente le sujet et un point que j’ai travaillé. Les deux dépôts de bulletins d’essai couvrent le même atelier.
 
 ## Applications web et API
 
@@ -20,7 +20,7 @@ Ces 14 dépôts retracent mes exercices et mes ateliers en équipe. Pour chacun,
 | --- | --- | --- |
 | [Workshop_2023](https://github.com/Haykes/Workshop_2023) | Tournées et rendez-vous | Filtrer les tournées par date puis les modifier avec un formulaire Symfony. |
 | [Flutter-network](https://github.com/Haykes/Flutter-network) | Liste de tâches Flutter | Rétablir l’état de la liste quand une requête échoue. |
-| `PWA_handball` | Boîte à idées en React et TypeScript | Mettre à jour un vote avec la réponse de l’API et gérer les notifications du navigateur. |
+| [PWA_handball](https://github.com/Haykes/PWA_handball) | Boîte à idées en React et TypeScript | Mettre à jour un vote avec la réponse de l’API et gérer les notifications du navigateur. |
 
 ## Déploiement et infrastructure
 
@@ -29,6 +29,6 @@ Ces 14 dépôts retracent mes exercices et mes ateliers en équipe. Pour chacun,
 | [Forum_docker](https://github.com/Haykes/Forum_docker) | Forum avec Node.js, MySQL et Docker Swarm | Relier les services par le réseau et conserver les messages dans un volume. |
 | [tp_devsecops_frontend](https://github.com/Haykes/tp_devsecops_frontend) | Interface React sous Docker | Compiler avec Node.js puis servir les fichiers produits avec Nginx. |
 | [tp_devsecops_backend](https://github.com/Haykes/tp_devsecops_backend) | Express et MySQL sous Docker Compose | Attendre la disponibilité de la base avant de démarrer le serveur. |
-| `mds-project-cloud` | Stockage de fichiers sur S3 | Transmettre un fichier à Express et réserver les accès S3 au serveur. |
+| [mds-project-cloud](https://github.com/Haykes/mds-project-cloud) | Stockage de fichiers sur S3 | Transmettre un fichier à Express et réserver les accès S3 au serveur. |
 
 [Retour au profil](https://github.com/Haykes)

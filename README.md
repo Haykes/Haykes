@@ -24,4 +24,4 @@ J’aime reprendre des applications qui tournent depuis plusieurs années et les
 
 ---
 
-[Projets de formation](./ecole/cours/README.md)
+[Mes 14 projets de cours](https://github.com/Haykes/Haykes/tree/main/ecole/cours)
