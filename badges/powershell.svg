@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="22" viewBox="0 0 138 22" role="img" aria-label="PowerShell · bases">
+ <title>PowerShell · bases</title>
+ <style>
+  @media (prefers-reduced-motion:no-preference){
+    .tag{animation:enter .34s 3.437s ease-out both}
+    .gloss{animation:pass .58s 3.537s ease-out both}
+  }
+  @keyframes enter{from{opacity:.16;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes pass{0%{opacity:0;transform:translateX(-22px)}35%{opacity:.18}100%{opacity:0;transform:translateX(158px)}}
+ </style>
+ <g class="tag">
+ <rect width="100%" height="100%" fill="#1f5090"/>
+ <g color="#ffffff" transform="translate(5 4) scale(.58333)"><path d="M23.181 2.974c.568 0 .923.463.792 1.035l-3.659 15.982c-.13.572-.697 1.035-1.265 1.035H.819c-.568 0-.923-.463-.792-1.035L3.686 4.009c.13-.572.697-1.035 1.265-1.035zm-8.375 9.346c.251-.394.227-.905-.09-1.243L9.122 5.125c-.38-.404-1.037-.407-1.466-.003-.429.402-.468 1.056-.088 1.46l4.662 4.96v.11l-7.42 5.374c-.45.327-.533.977-.187 1.453.346.476.991.597 1.44.27l8.229-5.91c.28-.196.438-.365.514-.52zm-2.796 4.399a.928.928 0 00-.934.923c0 .51.418.923.934.923h4.433a.928.928 0 00.934-.923.928.928 0 00-.934-.923z" fill="#ffffff"/></g>
+ <text x="23" y="15.3" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" textLength="108" lengthAdjust="spacingAndGlyphs" fill="#ffffff">PowerShell · bases</text>
+ <path class="gloss" fill="#fff" opacity="0" d="M0 0h14L4 22h-14Z"/>
+ </g>
+</svg>

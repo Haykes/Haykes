@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="71" height="22" viewBox="0 0 71 22" role="img" aria-label="Next.js">
+ <title>Next.js</title>
+ <style>
+  @media (prefers-reduced-motion:no-preference){
+    .tag{animation:enter .34s 2.192s ease-out both}
+    .gloss{animation:pass .58s 2.292s ease-out both}
+  }
+  @keyframes enter{from{opacity:.16;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes pass{0%{opacity:0;transform:translateX(-22px)}35%{opacity:.18}100%{opacity:0;transform:translateX(91px)}}
+ </style>
+ <g class="tag">
+ <rect width="100%" height="100%" fill="#18191b"/>
+ <g color="#ffffff" transform="translate(5 4) scale(.58333)"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z" fill="#ffffff"/></g>
+ <text x="23" y="15.3" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" textLength="41" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Next.js</text>
+ <path class="gloss" fill="#fff" opacity="0" d="M0 0h14L4 22h-14Z"/>
+ </g>
+</svg>

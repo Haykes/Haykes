@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="22" viewBox="0 0 73 22" role="img" aria-label="Docker">
+ <title>Docker</title>
+ <style>
+  @media (prefers-reduced-motion:no-preference){
+    .tag{animation:enter .34s 2.939s ease-out both}
+    .gloss{animation:pass .58s 3.039s ease-out both}
+  }
+  @keyframes enter{from{opacity:.16;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes pass{0%{opacity:0;transform:translateX(-22px)}35%{opacity:.18}100%{opacity:0;transform:translateX(93px)}}
+ </style>
+ <g class="tag">
+ <rect width="100%" height="100%" fill="#0865bc"/>
+ <g color="#ffffff" transform="translate(5 4) scale(.58333)"><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" fill="#ffffff"/></g>
+ <text x="23" y="15.3" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" textLength="43" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Docker</text>
+ <path class="gloss" fill="#fff" opacity="0" d="M0 0h14L4 22h-14Z"/>
+ </g>
+</svg>

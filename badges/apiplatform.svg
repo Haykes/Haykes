@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="22" viewBox="0 0 102 22" role="img" aria-label="API Platform">
+ <title>API Platform</title>
+ <style>
+  @media (prefers-reduced-motion:no-preference){
+    .tag{animation:enter .34s 1.860s ease-out both}
+    .gloss{animation:pass .58s 1.960s ease-out both}
+  }
+  @keyframes enter{from{opacity:.16;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes pass{0%{opacity:0;transform:translateX(-22px)}35%{opacity:.18}100%{opacity:0;transform:translateX(122px)}}
+ </style>
+ <g class="tag">
+ <rect width="100%" height="100%" fill="#096660"/>
+ <g color="#ffffff" transform="translate(5 4) scale(.58333)"><path d="M9 2c-7 0-1 10-8 10 7 0 1 10 8 10M15 2c7 0 1 10 8 10-7 0-1 10-8 10" stroke="currentColor" fill="none" stroke-width="2.6"/></g>
+ <text x="23" y="15.3" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" textLength="72" lengthAdjust="spacingAndGlyphs" fill="#ffffff">API Platform</text>
+ <path class="gloss" fill="#fff" opacity="0" d="M0 0h14L4 22h-14Z"/>
+ </g>
+</svg>

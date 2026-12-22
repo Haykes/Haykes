@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="22" viewBox="0 0 54 22" role="img" aria-label="SQL">
+ <title>SQL</title>
+ <style>
+  @media (prefers-reduced-motion:no-preference){
+    .tag{animation:enter .34s 1.279s ease-out both}
+    .gloss{animation:pass .58s 1.379s ease-out both}
+  }
+  @keyframes enter{from{opacity:.16;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes pass{0%{opacity:0;transform:translateX(-22px)}35%{opacity:.18}100%{opacity:0;transform:translateX(74px)}}
+ </style>
+ <g class="tag">
+ <rect width="100%" height="100%" fill="#22587c"/>
+ <g color="#ffffff" transform="translate(5 4) scale(.58333)"><g stroke="currentColor" stroke-width="2" fill="none"><ellipse cx="12" cy="5.5" rx="8.5" ry="3.5"/><path d="M3.5 5.5v13c0 4.7 17 4.7 17 0v-13m-17 6.5c0 4.7 17 4.7 17 0"/></g></g>
+ <text x="23" y="15.3" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11.5" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#ffffff">SQL</text>
+ <path class="gloss" fill="#fff" opacity="0" d="M0 0h14L4 22h-14Z"/>
+ </g>
+</svg>
